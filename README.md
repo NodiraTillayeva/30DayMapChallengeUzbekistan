@@ -78,6 +78,8 @@ Official themes: [30daymapchallenge.com/2026](https://30daymapchallenge.com/2026
 
 ⛰️ **Day 25 tutorial:** [Is this a map? Chimgan in 3D](<./2026/Day 25 Is this a map/tutorial/README.md>). Turn satellite heights into a 3D map with plotly in Google Colab: rotate Chimgan and Charvak with your mouse, stretch the mountains, lay a Sentinel-2 picture on top, and draw the same mountains with lines only.
 
+🤖 **Day 27 tutorial:** [An AI draws the fields](<./2026/Day 27 New tool/tutorial/README.md>). Let Meta's Segment Anything model (SAM 2) outline the fields of the Fergana valley with segment-geospatial in Google Colab: measure every field, find the green ones, outline a field with one point, and compare with Mirzachul.
+
 <details>
 <summary><b>See all 30 themes for 2026</b></summary>
 
