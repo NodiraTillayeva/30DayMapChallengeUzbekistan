@@ -80,6 +80,8 @@ Official themes: [30daymapchallenge.com/2026](https://30daymapchallenge.com/2026
 
 🤖 **Day 27 tutorial:** [An AI draws the fields](<./2026/Day 27 New tool/tutorial/README.md>). Let Meta's Segment Anything model (SAM 2) outline the fields of the Fergana valley with segment-geospatial in Google Colab: measure every field, find the green ones, outline a field with one point, and compare with Mirzachul.
 
+🫨 **Day 28 tutorial:** [Earthquakes you can feel](<./2026/Day 28 Senses Feeling/tutorial/README.md>). Download every earthquake in Central Asia since 1900 from the USGS in Google Colab: map them by magnitude and depth, find the biggest ones in Uzbekistan, and map where people felt the 2023 Hindu Kush earthquake.
+
 <details>
 <summary><b>See all 30 themes for 2026</b></summary>
 
