@@ -84,6 +84,8 @@ Official themes: [30daymapchallenge.com/2026](https://30daymapchallenge.com/2026
 
 🟩 **Day 29 tutorial:** [25 years of Tashkent, pixel by pixel](<./2026/Day 29 Raster/tutorial/README.md>). Follow 25 summers of Landsat pixels in Google Colab: see Amir Temur Square lose its old trees in 2009 and Tashkent City rise from 2018, and map when every pixel of central Tashkent changed.
 
+✏️ **Day 30 tutorial:** [A hand-drawn sticker map](<./2026/Day 30 Pen and Paper/tutorial/README.md>). Turn icons drawn on paper into stickers and build a small website with HTML, CSS and JavaScript: a hand-drawn map of Uzbekistan's plants with a clickable legend.
+
 <details>
 <summary><b>See all 30 themes for 2026</b></summary>
 

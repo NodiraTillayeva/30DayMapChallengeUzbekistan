@@ -1,0 +1,108 @@
+/* Paper colours and one handwritten font */
+:root {
+  --paper: #e9dfca;
+  --ink: #2b2620;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;                 /* the map sits in the middle of the page */
+  background: var(--paper);
+  font-family: "Caveat", cursive;
+  color: var(--ink);
+}
+
+/* ── The map ───────────────────────────────────────────────────────── */
+/* The drawn base map is a background picture. aspect-ratio keeps the shape of
+   basemap.jpg (2000 × 1331 px), so 50% / 50% is always the middle of the picture. */
+.map {
+  position: relative;
+  width: min(100vw, 150vh);            /* as big as the screen allows */
+  aspect-ratio: 2000 / 1331;
+  background: url("basemap.jpg") center / cover;
+  overflow: hidden;
+}
+
+/* ── The stickers ──────────────────────────────────────────────────── */
+/* left/top place a sticker; translate(-50%, -50%) puts its middle on the place;
+   rotate gives each sticker a little turn, like it was stuck on by hand. */
+.sticker {
+  position: absolute;
+  width: 6.5%;
+  transform: translate(-50%, -50%) rotate(var(--turn, 0deg));
+  transition: transform 0.2s, opacity 0.2s;
+}
+/* The sticker look: four white shadows with no blur (up, down, left, right) make a white
+   border around any cut-out drawing, and one soft dark shadow lifts it off the paper. */
+.sticker img {
+  display: block;
+  width: 100%;
+  filter:
+    drop-shadow(3px 0 0 white) drop-shadow(-3px 0 0 white)
+    drop-shadow(0 3px 0 white) drop-shadow(0 -3px 0 white)
+    drop-shadow(2px 4px 4px rgba(60, 45, 25, 0.35));
+}
+
+/* The place name, shown when you point at a sticker */
+.sticker .label {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translateX(-50%) rotate(calc(-1 * var(--turn, 0deg)));
+  white-space: nowrap;
+  font-size: clamp(14px, 1.6vw, 22px);
+  font-weight: 700;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+}
+
+/* Point at a sticker: it lifts up, turns straight and shows its name */
+.sticker:hover { transform: translate(-50%, -58%) rotate(0deg) scale(1.25); z-index: 3; }
+.sticker:hover .label { opacity: 1; }
+
+/* When a legend row is on, the other plants fade out */
+.map.filtered .sticker:not(.match) { opacity: 0.15; }
+
+/* ── The legend ────────────────────────────────────────────────────── */
+/* A paper note in the bottom-left corner of the map */
+.legend {
+  position: absolute;
+  left: 2%;
+  bottom: 3%;
+  z-index: 5;
+  padding: 0.6em 1em 0.8em;
+  background: #fbf6ea;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  box-shadow: 3px 3px 0 var(--ink);
+  transform: rotate(-1.5deg);
+  font-size: clamp(13px, 1.7vw, 24px);
+}
+.legend h1 { margin: 0 0 0.3em; font-size: 1.3em; line-height: 1; }
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  width: 100%;
+  padding: 0.1em 0.3em;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.row:hover, .row.on { background: #efe3c8; }
+.row img { width: 2em; height: 2em; object-fit: contain; }
+
+/* On a narrow phone, the legend goes under the map */
+@media (max-width: 600px) {
+  body { place-items: start center; }
+  .map { overflow: visible; margin-bottom: 240px; }
+  .legend { top: 102%; bottom: auto; left: 4%; transform: none; font-size: 20px; }
+}
