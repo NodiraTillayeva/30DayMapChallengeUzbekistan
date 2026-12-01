@@ -82,6 +82,8 @@ Official themes: [30daymapchallenge.com/2026](https://30daymapchallenge.com/2026
 
 🫨 **Day 28 tutorial:** [Earthquakes you can feel](<./2026/Day 28 Senses Feeling/tutorial/README.md>). Download every earthquake in Central Asia since 1900 from the USGS in Google Colab: map them by magnitude and depth, find the biggest ones in Uzbekistan, and map where people felt the 2023 Hindu Kush earthquake.
 
+🟩 **Day 29 tutorial:** [25 years of Tashkent, pixel by pixel](<./2026/Day 29 Raster/tutorial/README.md>). Follow 25 summers of Landsat pixels in Google Colab: see Amir Temur Square lose its old trees in 2009 and Tashkent City rise from 2018, and map when every pixel of central Tashkent changed.
+
 <details>
 <summary><b>See all 30 themes for 2026</b></summary>
 
