@@ -1,0 +1,78 @@
+.loading {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  overflow: hidden;
+  background: #080807;
+  opacity: 1;
+  visibility: visible;
+  place-items: center;
+  transition: opacity 680ms ease, visibility 0s;
+}
+
+.loading[data-active='false'] {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 680ms ease, visibility 0s linear 680ms;
+}
+
+.word {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  color: #090807;
+  font-family: 'Avenir Next Condensed', 'Arial Narrow', Inter, ui-sans-serif, sans-serif;
+  font-size: clamp(4.6rem, 12vw, 11rem);
+  font-stretch: condensed;
+  font-weight: 800;
+  line-height: .86;
+  letter-spacing: .065em;
+  opacity: .92;
+  text-align: center;
+  user-select: none;
+}
+
+.glowLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.glowSpot {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgb(95 23 15 / 26%) 0%,
+    rgb(61 15 12 / 14%) 38%,
+    transparent 74%
+  );
+  filter: blur(7px);
+  transform: translate(-50%, -50%);
+}
+
+.flames {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+@media (max-width: 560px) {
+  .word {
+    max-width: calc(100vw - 32px);
+    font-size: clamp(3.8rem, 18vw, 6.7rem);
+    letter-spacing: .05em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading { transition: none; }
+  .loading[data-active='false'] { transition: none; }
+}

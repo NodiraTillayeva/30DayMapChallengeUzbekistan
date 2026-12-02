@@ -1,0 +1,96 @@
+.scene,
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.scene {
+  overflow: hidden;
+}
+
+.scene[data-preview-open='true'] {
+  position: fixed;
+  z-index: 200;
+  background: #080807;
+}
+
+.canvas {
+  display: block;
+  outline: none;
+  cursor: default;
+  touch-action: none;
+}
+
+.canvas:active {
+  cursor: grabbing;
+}
+
+.detail {
+  position: absolute;
+  z-index: 4;
+  top: auto;
+  right: max(clamp(3rem, 6vw, 6.5rem), env(safe-area-inset-right));
+  bottom: max(clamp(4rem, 9vh, 7rem), env(safe-area-inset-bottom));
+  width: min(22rem, 32vw);
+  padding: 0;
+  color: rgba(242, 236, 221, 0.9);
+  background: transparent;
+  text-align: right;
+}
+
+.close {
+  position: fixed;
+  top: max(1rem, env(safe-area-inset-top));
+  right: max(1rem, env(safe-area-inset-right));
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  color: rgba(242, 236, 221, 0.88);
+  font: inherit;
+  font-size: 1.65rem;
+  line-height: 1;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.eyebrow,
+.title {
+  margin: 0;
+}
+
+.eyebrow {
+  color: rgba(194, 182, 160, 0.72);
+  font-size: 0.75rem;
+}
+
+.title {
+  margin-top: 0.3rem;
+  font-size: clamp(1rem, 1.5vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+@media (max-width: 699px) {
+  .detail {
+    top: auto;
+    right: max(1.5rem, env(safe-area-inset-right));
+    bottom: max(4rem, env(safe-area-inset-bottom));
+    width: min(22rem, calc(100vw - 3rem));
+    padding: 0;
+    text-align: right;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .detail {
+    scroll-behavior: auto;
+  }
+}
