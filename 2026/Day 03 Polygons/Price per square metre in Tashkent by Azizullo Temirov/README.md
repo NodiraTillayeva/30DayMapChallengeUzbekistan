@@ -1,8 +1,8 @@
 # What one square metre costs in each Tashkent district
 
-**Author:** Azizullo Temirov · [LinkedIn](https://www.linkedin.com/in/azizullo)
-**Theme:** Day 03 Polygons · #30DayMapChallenge 2026
-**Data:** official average apartment prices per m² for Tashkent's 12 districts (1 September 2026); district borders from OpenStreetMap
+**Author:** Azizullo Temirov · [LinkedIn](https://www.linkedin.com/in/azizullo)  
+**Theme:** Day 03 Polygons · #30DayMapChallenge 2026  
+**Data:** official average apartment prices per m² for Tashkent's 12 districts (1 September 2026); district borders from OpenStreetMap  
 **Tools:** Python (matplotlib)
 
 ![Price per square metre by district](map.png)
