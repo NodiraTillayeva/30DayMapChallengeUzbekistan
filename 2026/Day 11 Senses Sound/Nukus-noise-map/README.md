@@ -10,7 +10,7 @@ Using [archiMap](https://lnkd.in/eB6Jwyvy), I created a noise map illustrating t
 
 ## Map
 
-![nukus-noise-map](map.png)
+![nukus-noise-map](map.jpg)
 
 ## About the Map
 
