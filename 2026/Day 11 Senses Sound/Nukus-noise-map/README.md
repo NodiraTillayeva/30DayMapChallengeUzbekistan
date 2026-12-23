@@ -10,7 +10,7 @@ Using [archiMap](https://lnkd.in/eB6Jwyvy), I created a noise map illustrating t
 
 ## Map
 
-![Mapping the Urban Noise: Nukus City](map.png)
+![nukus-noise-map](map.png)
 
 ## About the Map
 
